@@ -91,6 +91,11 @@ cd vim
 make VIMRUNTIMEDIR=/usr/local/share/vim/vim82
 ```
 
+if you don't need gui version of vim, so compiling a version of vim
+with --disable-gui .
+
+--disable-gui
+
 On CentOS7(x86_64), change `--with-python-config-dir=/usr/lib/python2.7/config` to `--with-python-config-dir=/lib64/python2.7/config`.
 
 If you want to be able to easily uninstall vim use `checkinstall`.
